@@ -1,0 +1,53 @@
+:root {
+    --azul-principal: #0d6efd;
+    --azul-oscuro: #0b2545;
+    --texto-oscuro: #1f2937;
+    --borde-suave: #dee2e6;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--texto-oscuro);
+    line-height: 1.6;
+}
+
+.seccion-inicio {
+    background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-principal));
+}
+
+.imagen-soporte {
+    max-height: 360px;
+    object-fit: cover;
+    border: 2px solid var(--borde-suave);
+}
+
+.tarjeta-servicio {
+    border: 1px solid var(--borde-suave);
+    border-radius: 10px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(11, 37, 69, 0.14) !important;
+}
+
+.formulario-contacto {
+    border: 1px solid var(--borde-suave);
+}
+
+@media (max-width: 576px) {
+    .seccion-inicio {
+        padding-top: 2.5rem !important;
+        padding-bottom: 2.5rem !important;
+    }
+
+    .seccion-inicio .btn-lg {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .imagen-soporte {
+        max-height: 240px;
+    }
+}

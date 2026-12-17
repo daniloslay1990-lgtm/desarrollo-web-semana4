@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Servicios Tecnológicos</title>
+
+    <!-- Bootstrap 5 CSS vía CDN -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous"
+    >
+
+    <!-- Estilos CSS3 personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="encabezado-principal sticky-top shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Menú principal">
+            <div class="container">
+                <div>
+                    <a class="navbar-brand fw-bold d-block" href="#inicio">Sistema de Servicios Tecnológicos</a>
+                    <small class="text-light opacity-75">Soluciones tecnológicas para todos</small>
+                </div>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuNavegacion"
+                    aria-controls="menuNavegacion"
+                    aria-expanded="false"
+                    aria-label="Mostrar menú de navegación"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuNavegacion">
+                    <ul class="navbar-nav ms-auto mt-2 mt-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#nosotros">Quiénes Somos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="seccion-inicio text-center text-white py-5">
+            <div class="container p-3 m-3 mx-auto">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-9">
+                        <h2 class="display-6 fw-bold mb-3">Inicio</h2>
+                        <p class="lead mb-4">
+                            Bienvenidos a nuestro sitio web. Nuestro proyecto
+                            está enfocado en ofrecer soluciones tecnológicas,
+                            mantenimiento de equipos y asistencia informática.
+                        </p>
+                        <div class="d-flex flex-wrap justify-content-center gap-3">
+                            <a href="#servicios" class="btn btn-primary btn-lg">Ver Servicios</a>
+                            <a href="#contacto" class="btn btn-outline-light btn-lg">Contáctanos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="py-5">
+            <div class="container">
+                <h2 class="h2 fw-bold text-center mb-4">Quiénes Somos</h2>
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-lg-7">
+                        <article class="p-3">
+                            <p>
+                                Somos un proyecto orientado al área de servicios
+                                tecnológicos e informáticos, cuyo propósito es
+                                brindar soluciones prácticas y confiables a las necesidades
+                                de las personas y organizaciones. Buscamos
+                                facilitar el uso diario de la tecnología mediante
+                                servicios de mantenimiento preventivo y correctivo,
+                                instalación de software, configuración de redes y
+                                soporte técnico especializado. Nuestro compromiso es ofrecer
+                                una atención responsable, puntual, eficiente y de calidad.
+                                Además, promovemos el uso seguro y adecuado de las
+                                herramientas digitales y la importancia de
+                                mantener los equipos informáticos en óptimas
+                                condiciones operativas. A través de este sitio web,
+                                presentamos nuestros servicios, información
+                                institucional y medios de contacto para que
+                                los usuarios conozcan nuestro trabajo
+                                y accedan fácilmente a nuestras soluciones tecnológicas.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-lg-5 text-center">
+                        <img
+                            src="servicio-tecnico.jpg"
+                            alt="Servicio técnico de hardware y software"
+                            class="img-fluid rounded shadow imagen-soporte"
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="bg-light py-5">
+            <div class="container">
+                <h2 class="h2 fw-bold text-center mb-4">Servicios o Productos</h2>
+
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm tarjeta-servicio">
+                            <div class="card-body p-3">
+                                <h3 class="h5 card-title fw-bold">Mantenimiento de computadoras</h3>
+                                <p class="card-text">
+                                    Mantenimiento preventivo y correctivo para optimizar el rendimiento y la vida útil de tus equipos.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm tarjeta-servicio">
+                            <div class="card-body p-3">
+                                <h3 class="h5 card-title fw-bold">Instalación de programas</h3>
+                                <p class="card-text">
+                                    Configuración e instalación segura de sistemas operativos, controladores y herramientas de trabajo.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm tarjeta-servicio">
+                            <div class="card-body p-3">
+                                <h3 class="h5 card-title fw-bold">Soporte técnico informático</h3>
+                                <p class="card-text">
+                                    Diagnóstico y solución de fallas de hardware y software con atención responsable y oportuna.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-6">
+                        <article class="card h-100 shadow-sm tarjeta-servicio">
+                            <div class="card-body p-3">
+                                <h3 class="h5 card-title fw-bold">Asesoramiento tecnológico</h3>
+                                <p class="card-text">
+                                    Orientación práctica para elegir equipos, mejorar el uso seguro de herramientas digitales y planificar mejoras.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-12 col-lg-6">
+                        <article class="card h-100 shadow-sm tarjeta-servicio">
+                            <div class="card-body p-3">
+                                <h3 class="h5 card-title fw-bold">Configuración de redes</h3>
+                                <p class="card-text">
+                                    Instalación, ajuste y comprobación de conectividad de red para hogares, oficinas y espacios de trabajo.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-5">
+            <div class="container">
+                <h2 class="h2 fw-bold text-center mb-4">Contacto</h2>
+
+                <div class="row g-4">
+                    <div class="col-12 col-lg-7">
+                        <form action="#" method="post" class="formulario-contacto p-4 rounded shadow-sm bg-white">
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="asunto" class="form-label">Asunto</label>
+                                <input type="text" class="form-control" id="asunto" name="asunto" placeholder="Asunto de tu consulta" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu mensaje" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                        </form>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <div class="p-4 rounded bg-light h-100 shadow-sm">
+                            <h3 class="h5 fw-bold mb-3">Datos y canales de contacto</h3>
+                            <p><strong>Correo:</strong> serviciospc@gmail.com</p>
+                            <p><strong>Teléfono:</strong> 0995820379</p>
+                            <p><strong>Dirección:</strong> Pichincha - Quito - Calderón</p>
+
+                            <div class="d-flex flex-wrap gap-2 mt-3">
+                                <a href="mailto:serviciospc@gmail.com" class="btn btn-outline-primary btn-sm">Enviar correo</a>
+                                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Facebook</a>
+                                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn-danger btn-sm">Instagram</a>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Calderon+Quito+Pichincha+Ecuador" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-sm">Ubicación</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="video" class="bg-light py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-8 text-center">
+                        <h2 class="h2 fw-bold mb-4">Video relacionado con nuestro proyecto</h2>
+                        <div class="ratio ratio-16x9 shadow rounded overflow-hidden">
+                            <iframe
+                                src="https://www.youtube.com/embed/E4UTbXDii7k"
+                                title="Servicio Técnico de Computadoras reparación y mantenimiento de computadoras portátiles y de escritorio"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <aside class="py-4">
+            <div class="container">
+                <div class="p-3 m-3 border-start border-4 border-primary bg-light rounded">
+                    <h2 class="h5 fw-bold">Información adicional</h2>
+                    <p class="mb-1">Atención de lunes a viernes.</p>
+                    <p class="mb-0">Ofrecemos asesoramiento tecnológico.</p>
+                </div>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p class="mb-1">Estudiante: Edwin Danilo Guaña Farinango</p>
+            <p class="mb-1">Asignatura: Desarrollo de Aplicaciones Web</p>
+            <p class="mb-1">Año: 2026</p>
+            <p class="mb-0">Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle vía CDN -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"
+    ></script>
+
+</body>
+</html>
